@@ -417,7 +417,7 @@ Since I don't have access to actual data, I am replacing it with placeholders an
 
 Owners: product and engineering build; lifecycle picks the jobs and writes the messages; brand design and copy write the questions. WBS rows 8.5 and 8.6.
 
-**The next useful thing, by collaboration style**
+**Big bet: the next useful thing, by collaboration style**
 
 Which capability the welcome window and its emails show next follows the user's mode_primary tag, section 6. Shares are conversations matched to each occupation's tasks, May 2026[<sup>16</sup>](https://www.anthropic.com/economic-index).
 
@@ -427,7 +427,7 @@ Which capability the welcome window and its emails show next follows the user's 
 | Collaborator | task_iteration, validation | \[S\] editors' tasks 66% augmentation; marketing managers' tasks 62%; picking KPIs 78%                | features that keep context: projects, memory, styles                                 |
 | Learner      | learning                   | \[S\] tutors' tasks: reviewing class material 49% learning mode; teaching study skills 46%            | features that teach: the learning style, Research, /quiz-me                          |
 
-Test variable inside big bet 1: the next capability picked by collaboration style, against one fixed order for all.
+Run as its own big bet: one capability at a time, picked by collaboration style, against one fixed order for all. Segment: Free, Light and Habit; Pro / Max, Underusing. Metric: use_case_count at day 30 and 60-day paid retention. Kill if use cases go up and 60-day retention stays flat. It starts once the mode_primary tag is computed, section 6.
 
 **First 60-second tasks, from the most frequent work tasks**
 
@@ -441,6 +441,7 @@ Big bets go in this order: the welcome window and its email flows first, then th
 | big bet    | declared jobs at onboarding from the survey, detailed above, + branched first week with one starter skill per job, detailed above | Free, New / inactive                               | week-2 active days, use_case_count d30                   | control: today's onboarding                                             | branching moves clicks only                                             |
 | big bet    | limit wall: fresh chat with summary at ~70%, three choices at the wall                                                            | Free, At limit; Pro / Max, At cap                  | messages / week Y days after first hit; paid conversion  | control: today's limit message; near-miss users for the rationing check | usage of just-hit users matches near-miss users at 95–99% within 7 days |
 | big bet    | one account view across claude.ai, Claude Code, Cowork; "continue in Claude Code" handoff                                         | Paid, Moved surface                                | retention per account                                    | control: accounts without the handoff                                   | \< 5% of claude.ai churners active on another surface within 30 days    |
+| big bet    | the next useful thing by collaboration style, detailed above                                                                      | Free, Light and Habit; Pro / Max, Underusing       | use_case_count d30, 60-day paid retention                | control: one fixed order for all                                        | use cases up, 60-day retention flat                                     |
 | micro      | limit-hit message: own pattern + local price                                                                                      | Free, At limit                                     | 14-day paid conversion                                   | control: the current limit email                                        | no lift vs current email                                                |
 | micro      | one-tap credit claim + expiry reminder                                                                                            | Paid, with credit                                  | 60-day paid retention                                    | control: the current credit email                                       | claim rate up, retention flat                                           |
 | micro      | annual offer at first renewal + card-update flow                                                                                  | Paid, first paid month                             | 12-month revenue per user, involuntary churn             | control: no annual offer at renewal                                     | revenue ≤ control                                                       |
