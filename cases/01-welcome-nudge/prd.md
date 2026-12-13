@@ -1,6 +1,6 @@
 # PRD: welcome nudge
 
-concept by Oksana · draft for review
+Concept by Oksana. Draft for review
 
 ## Problem
 

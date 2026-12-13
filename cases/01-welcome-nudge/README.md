@@ -1,11 +1,11 @@
 # Case 1: welcome nudge
 
-concept by Oksana · status: in review. Build starts once the items under "Before engineering starts" are closed.
+Concept by Oksana. Status: in review. Build starts once the items under "Before engineering starts" are closed.
 
 New free users land on an empty welcome page. They have to know what to ask. This case adds five chips under the input. A chip puts a ready prompt in the input, the user sends it, and gets a first useful answer in under a minute. A user who doesn't start a chat on day 1 gets the same chips by push and email on day 2. The change runs against a holdout, and free → paid by day 30 decides it.
 
 - Prototype: [canvas, 3 screens](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9)
-- Holdout dashboard: [welcome nudge · holdout test](https://claude.ai/artifact/EZh9aEHnFVkmdRGpJ3jvQ2)
+- Holdout dashboard: [welcome nudge, holdout test](https://claude.ai/artifact/EZh9aEHnFVkmdRGpJ3jvQ2)
 - Plan tasks: 6.1 (onboarding email quick test, days 5 to 10), 6.3 (big bet brief, days 12 to 20), 5.1 (holdout, days 6 to 10), 6.5 (sample and cost, days 22 to 25), 6.6 and 6.7 (copy, QA, legal, days 23 to 28), 6.8 (launch, days 28 to 30), 7.5 (readout, days 31 to 45)
 
 ## Documents
@@ -51,9 +51,9 @@ Missing, with who closes it:
 
 | # | Decision | Options | My recommendation |
 |---|---|---|---|
-| D1 | Chip set | same five for everyone · by market or language · by declared job later | same five for everyone in the first test |
-| D2 | Follow-up chips under the first answer | fixed per chip (as drawn) · written by the model each time | written by the model, if the suggestion widget that connectors use can run in a normal chat; fixed otherwise |
-| D3 | Day-2 nudge vs the existing onboarding email that day | replace it · add to it | replace it, so the nudge arm gets no more messages than the holdout |
-| D4 | Platforms in the first test | web only · web and apps | web only; apps after the readout |
+| D1 | Chip set | same five for everyone; by market or language; by declared job later | same five for everyone in the first test |
+| D2 | Follow-up chips under the first answer | fixed per chip (as drawn); written by the model each time | written by the model, if the suggestion widget that connectors use can run in a normal chat; fixed otherwise |
+| D3 | Day-2 nudge vs the existing onboarding email that day | replace it; add to it | replace it, so the nudge arm gets no more messages than the holdout |
+| D4 | Platforms in the first test | web only; web and apps | web only; apps after the readout |
 | D5 | Holdout share H, stage shares S₁ and S₂, stage lengths T₀ to T₂ | set from traffic and N | set at 6.5 |
-| D6 | Users in the global holdout (5.1) | excluded · included | excluded from both arms |
+| D6 | Users in the global holdout (5.1) | excluded; included | excluded from both arms |

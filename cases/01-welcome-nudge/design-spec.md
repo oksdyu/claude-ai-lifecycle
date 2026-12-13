@@ -1,6 +1,6 @@
 # Design spec: welcome nudge
 
-concept by Oksana · drawn for desktop web only; other platforms are still to design
+Concept by Oksana. Drawn for desktop web only; other platforms are still to design
 
 Prototype: [canvas](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9). The prototype is a sketch inspired by the claude.ai layout. Spacing, type and colour follow the product's own design system when built.
 
@@ -40,10 +40,10 @@ Prototype: [canvas](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9). The prot
 
 | Chip | Prompt put in the input | Follow-up chips |
 |---|---|---|
-| Plan the day | Plan my day: two calls, a report due at 5 pm, gym and groceries. | Move the gym to the morning · Add a 20-minute break · Make it a checklist |
-| Work | Turn my notes into a short team update: QA done, launch moves to Friday, need design sign-off. | Make it shorter · Write it for Slack · Add the next steps |
-| Create | Write a 4-line birthday poem for my mom. She loves her garden. | Make it funnier · Write a card message too · Turn it into a song |
-| Explore | Explain how tides work, like I am 12. | Why are some tides bigger? · Draw it as a diagram · Quiz me on it |
-| Learn | Quiz me on Spanish basics, one question at a time. | Give me a hint · Make it harder · Switch to French |
+| Plan the day | Plan my day: two calls, a report due at 5 pm, gym and groceries. | Move the gym to the morning; Add a 20-minute break; Make it a checklist |
+| Work | Turn my notes into a short team update: QA done, launch moves to Friday, need design sign-off. | Make it shorter; Write it for Slack; Add the next steps |
+| Create | Write a 4-line birthday poem for my mom. She loves her garden. | Make it funnier; Write a card message too; Turn it into a song |
+| Explore | Explain how tides work, like I am 12. | Why are some tides bigger?; Draw it as a diagram; Quiz me on it |
+| Learn | Quiz me on Spanish basics, one question at a time. | Give me a hint; Make it harder; Switch to French |
 
 The prompts carry sample details so the first answer is useful as is. The user can edit them before sending. If D2 goes to model-written follow-ups, the third column is only an example.

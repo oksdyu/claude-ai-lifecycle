@@ -1,6 +1,6 @@
 # Experiment: welcome nudge vs holdout
 
-concept by Oksana · to agree with data science before launch (5.2, 5.3)
+Concept by Oksana. To agree with data science before launch (5.2, 5.3)
 
 ## Hypothesis
 
@@ -12,7 +12,7 @@ If a new free user can start from a ready prompt on the welcome page, more of th
 |---|---|
 | Unit | account |
 | Eligible | new free accounts from the test start date; desktop web (D4); not in the global holdout (D6) |
-| Arms | nudge: chips, prefilled prompts, follow-up chips, day-2 push and email · holdout: today's welcome page and today's drip |
+| Arms | nudge: chips, prefilled prompts, follow-up chips, day-2 push and email; holdout: today's welcome page and today's drip |
 | Split | holdout H% of eligible sign-ups through every rollout stage; the rest of the traffic outside the nudge share is not in the test |
 | Assignment | random at sign-up, sticky across devices |
 | Exposure | `welcome_nudge_eligible`, logged in both arms |

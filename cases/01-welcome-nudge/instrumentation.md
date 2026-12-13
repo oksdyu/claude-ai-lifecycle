@@ -1,6 +1,6 @@
 # Instrumentation: welcome nudge
 
-concept by Oksana · event names are proposals; map them to the existing event schema
+Concept by Oksana. Event names are proposals; map them to the existing event schema
 
 ## Assignment
 
