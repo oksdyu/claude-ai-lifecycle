@@ -29,7 +29,7 @@ per_user AS (
     -- claude.ai opened from a nudge email or push link, prompt already in the input
     LOGICAL_OR(ev.event_name = 'welcome_nudge_prefill_opened') AS deeplink_open,
     COUNT(DISTINCT IF(ev.event_name = 'message_sent' AND ev.ts < TIMESTAMP_ADD(s.signup_at, INTERVAL 7 DAY), DATE(ev.ts), NULL)) >= 3 AS active3_w1,
-    LOGICAL_OR(ev.event_name = 'message_sent' AND ev.ts >= TIMESTAMP_ADD(s.signup_at, INTERVAL 21 DAY)) AS active_w4
+    LOGICAL_OR(ev.event_name = 'message_sent' AND ev.ts >= TIMESTAMP_ADD(s.signup_at, INTERVAL 21 DAY) AND ev.ts < TIMESTAMP_ADD(s.signup_at, INTERVAL 28 DAY)) AS active_w4
   FROM assigned AS s
   LEFT JOIN ev USING (user_id)
   GROUP BY 1, 2, 3, 4
