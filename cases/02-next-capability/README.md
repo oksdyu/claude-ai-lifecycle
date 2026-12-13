@@ -10,7 +10,7 @@ Most users touch a small part of Claude. People work with Claude in different wa
 
 It runs as a big bet with three arms: card by style, the same card from one fixed order for everyone, and no card. Active in week 4 decides it.
 
-- Prototype: [canvas, page "Case 2", 3 screens](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9)
+- Prototype: [canvas, row "Case 2", 3 screens](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9)
 - Test dashboard: [next capability by style](https://claude.ai/artifact/MVmPi3LjwRPkNSCXjzNgJK)
 - Strategy: handbook section 10, "The next useful thing, by collaboration style"; style tag mode_primary in section 6
 - Plan tasks: 1.2 (privacy briefing, days 2 to 4), 2.5 and 4.6 (style tag in the user and signal tables), 5.1 and 5.2 (holdout and test layers), 6.3 and 6.4 (big bet scope and shortlist), 6.5 (sample and cost), 6.6 and 6.7 (copy, QA, legal), 6.8 (launch), 7.5 (readout)

@@ -2,7 +2,7 @@
 
 Concept by Oksana. Desktop web drawn; other platforms open (README gap 7)
 
-Prototype: [canvas, page "Case 2"](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9). The switch at the bottom, "demo arm: by style / fixed order", shows what the fixed-order arm sees.
+Prototype: [canvas, row "Case 2"](https://claude.ai/artifact/68iDgQix7Pi4ukfyupXDx9). The switch at the bottom, "demo arm: by style / fixed order", shows what the fixed-order arm sees.
 
 ## The card
 
