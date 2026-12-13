@@ -24,6 +24,7 @@ To know which moves matter, I would start with what each one is worth in the pro
 | [plan/45-day-plan.md](plan/45-day-plan.md) | The 45-day plan: checkpoints CP1 to CP5, WBS with 8 workstreams and 50 tasks, data sources, cleaning rules, people, access |
 | [channels/in-app-notifications.md](channels/in-app-notifications.md) | In-app notifications deck, Dec 10, 2026: surfaces today, value leaks, space rules, improvements, measurement, tests ([PDF](channels/claude_ai_in_app_notifications_v2.pdf)) |
 | [research/reddit-voices.md](research/reddit-voices.md) | What r/ClaudeAI says about claude.ai, Dec 2025 to Dec 2026 |
+| [research/economic-index-2026-05.md](research/economic-index-2026-05.md) | Anthropic Economic Index, May 2026: markets, US states, topics, job categories, top tasks, collaboration styles, with CSVs |
 | [cases/](cases/) | UI case concepts, one at a time |
 
 ## Number rules

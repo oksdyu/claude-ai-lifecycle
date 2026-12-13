@@ -118,8 +118,12 @@ Since I don't have access to actual data, I am replacing it with placeholders an
 | Annual paid retention, all AI labs     | \[B\] 20–45%, +10% price → −46% demand, working paper[<sup>4</sup>](https://fortune.com/2026/12/06/ai-subscription-retention-harvard-study/)                                                                                                                                                                                                                           |
 | AI app subscriptions, year-1 retention | \[B\] monthly plans 6.1% average, annual 21.1%[<sup>14</sup>](https://www.revenuecat.com/blog/growth/ai-app-retention-study)                                                                                                                                                                                                                                           |
 | Use mix on Claude                      | \[S\] personal 42%, work ~46%, coursework 12% in Feb 2026; personal ~35% weekdays → ~50% weekends[<sup>15</sup>](https://www.anthropic.com/research/economic-index-march-2026-report)[<sup>5</sup>](https://www.anthropic.com/research/economic-index-june-2026-report)                                                                                                |
+| Use mix, May 2026                      | \[S\] work 43.4%, personal 40.2%, coursework 16.5% of conversations[<sup>16</sup>](https://www.anthropic.com/economic-index)                                                                                                                                                                                                                                           |
 | Tenure effect                          | \[S\] users 6+ months: ~10% fewer personal chats, +7pp work, +3–5pp task success; Anthropic flags survivorship bias[<sup>15</sup>](https://www.anthropic.com/research/economic-index-march-2026-report)                                                                                                                                                                |
-| Task success                           | \[S\] personal 78%, software 61%[<sup>16</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)                                                                                                                                                                                                                                       |
+| Task success                           | \[S\] personal 78%, software 61%[<sup>17</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report)                                                                                                                                                                                                                                       |
+| Collaboration style                    | \[S\] 51.4% augmentation: the person stays in the task; 48.6% automation: the person hands the task to Claude[<sup>16</sup>](https://www.anthropic.com/economic-index)                                                                                                                                                                                                 |
+| Time on a task                         | \[S\] tasks a classifier estimates at about 5 hours working alone ran to about 40 minutes with Claude; an order-of-magnitude estimate from conversation content[<sup>16</sup>](https://www.anthropic.com/economic-index)                                                                                                                                               |
+| Usage by market                        | \[S\] top 10 countries hold 52.8% of observed usage; US 20.2%, India 7.1%, France 4.0%, UK 3.5%, Brazil 3.3%[<sup>16</sup>](https://www.anthropic.com/economic-index)                                                                                                                                                                                                  |
 | First renewal, AI app subscriptions    | \[B\] on monthly plans, 57.9% of subscribers at high-retention AI apps renew the first time vs 30.2% at low-retention apps; by the third renewal the gap narrows to 79.5% vs 68.5%[<sup>14</sup>](https://www.revenuecat.com/blog/growth/ai-app-retention-study). These are patterns, not proof of causation.                                                          |
 | Free → paid per month                  | D₁₀ = free accounts that start a paid plan in the month ÷ free accounts at the start of the month                                                                                                                                                                                                                                                                      |
 | Churn by plan                          | D₅ = payers on the plan who cancel or lapse in the month ÷ payers on the plan at the start of the month                                                                                                                                                                                                                                                                |
@@ -151,13 +155,53 @@ Segment names match the segmentation cube on the site. Moved surface and Lapsing
 
 "Moved surface": a coder who moves from claude.ai to Claude Code looks like churn in a claude.ai dashboard. Measure per account first.
 
+**Layers from the Anthropic Economic Index, May 2026**
+
+How to read: shares describe conversations matched to tasks or topics. They say nothing about who the users are or what jobs they hold. One period only, so no trends. Usage index = a place's share of Claude usage ÷ its share of working-age population; 1.0 = average. Countries compare with the world, US states with the US[<sup>16</sup>](https://www.anthropic.com/economic-index).
+
+**Market layer, by use mix**
+
+Countries with 0.5% or more of usage. Global mix: work 43.4%, personal 40.2%, coursework 16.5%.
+
+| Market type    | Countries                                                                                                                                                   | What changes in lifecycle                                               |
+|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| Personal-heavy | \[S\] personal share: US 49.7%, Canada 49.6%, Germany 48.7%, France 48.1%, Japan 47.2%[<sup>16</sup>](https://www.anthropic.com/economic-index)             | everyday and moment cards first; weekend sends                          |
+| Work-heavy     | \[S\] work share: Brazil 57.4%, UAE 54.6%, Vietnam 53.1%, Thailand 53.1%[<sup>16</sup>](https://www.anthropic.com/economic-index)                           | work signal earlier, then the Team plan; weekday-morning sends          |
+| Study-heavy    | \[S\] coursework share: Indonesia 45.9%, Peru 41.9%, Morocco 34.9%, Colombia 30.1%, Pakistan 29.7%[<sup>16</sup>](https://www.anthropic.com/economic-index) | the learning starter skill, /quiz-me; term and exam calendar per market |
+
+**Volume and usage per person[<sup>16</sup>](https://www.anthropic.com/economic-index)**
+
+- \[S\] highest usage index: Australia 6.4, Singapore 5.8, Switzerland 5.0; small populations push the index up
+- \[S\] India is \#2 by volume with 7.1% of usage, at an index of 0.3
+- \[S\] Brazil sits at 0.96, the global average; 62 of 121 countries are below 1.0
+- use: volume decides where a test gets its sample; the index shows where usage per person is still low
+
+**US states[<sup>16</sup>](https://www.anthropic.com/economic-index)**
+
+- \[S\] California, New York, Texas, Florida and Illinois hold 48% of US usage
+- \[S\] among the 10 largest states, Florida has the highest work share, 47.9%, and Washington the highest personal share, 54.3%
+- \[S\] coursework: Iowa 14.6% and Rhode Island 13.6%, against Utah 4.9% and Alaska 3.5%; US average 8.9%
+- use: send windows and seasonal calendars per state cluster, instead of one US calendar
+
+**Use-case clusters: 20 request topics[<sup>16</sup>](https://www.anthropic.com/economic-index)**
+
+- \[S\] the top 5 hold 67.8% of conversations: content creation and copywriting 22.7%, education and learning 13.2%, software development 11.5%, research 10.9%, hobbies and lifestyle 9.5%
+- \[S\] by market: software development 14.8% in Brazil and 16.2% in India against 11.5% globally; hobbies and lifestyle 13.6% in the US against 9.5%; education 21.9% in Indonesia and 19.3% in India against 13.2%
+- use: seed clusters for use_case_primary, section 6; the survey's 6 jobs are checked against these 5 topics at the first readout, WBS 8.7
+
+**Job categories: 22[<sup>16</sup>](https://www.anthropic.com/economic-index)**
+
+- \[S\] conversations matched to tasks in the top 3 categories hold 50.1%: computer and mathematical 23.8%; arts, design and media 13.6%; education and library 12.8%
+- \[S\] the top 6 hold 73.1%, adding sales 9.1%, office and admin 7.9%, management 5.9%
+- \[S\] sales tasks here are mostly product advice: "recommend products to customers" tasks rank \#3 and \#8 worldwide, so they read as everyday shopping questions
+
 ## 6. Task-type signals: Clio, policy, and how to make them usable
 
-**Is Clio still active?** The privacy center article on Clio was updated Mar 16, 2026[<sup>17</sup>](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), and the AEI June 2026 report[<sup>5</sup>](https://www.anthropic.com/research/economic-index-june-2026-report) classifies conversations with privacy-preserving classifiers: "transcripts are only read by another instance of Claude".
+**Is Clio still active?** The privacy center article on Clio was updated Mar 16, 2026[<sup>18</sup>](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), and the AEI June 2026 report[<sup>5</sup>](https://www.anthropic.com/research/economic-index-june-2026-report) classifies conversations with privacy-preserving classifiers: "transcripts are only read by another instance of Claude".
 
-**What Clio can't do for lifecycle:** the research version works on "broad, aggregate patterns only, never analyzing any specific individual or customer's behavior"[<sup>17</sup>](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), with minimum aggregation thresholds and no employee access to raw chats. A separate safety version can link to accounts, for safety only. So Clio gives lifecycle the map: which clusters exist, how big, at what hour. It can't hand over a list of users.
+**What Clio can't do for lifecycle:** the research version works on "broad, aggregate patterns only, never analyzing any specific individual or customer's behavior"[<sup>18</sup>](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), with minimum aggregation thresholds and no employee access to raw chats. A separate safety version can link to accounts, for safety only. So Clio gives lifecycle the map: which clusters exist, how big, at what hour. It can't hand over a list of users.
 
-**What the consumer privacy policy says, effective Sep 10, 2026[<sup>18</sup>](https://www.anthropic.com/legal/privacy):**
+**What the consumer privacy policy says, effective Sep 10, 2026[<sup>19</sup>](https://www.anthropic.com/legal/privacy):**
 
 - Inputs and Outputs are used to provide the service, for safety, and to improve the services and research. Training only if the user allows it: opt-in toggle since Aug 28, 2025; 5-year retention when on, 30 days when off
 - Anthropic sends "tailored recommendations about our Services"; direct marketing runs on legitimate interests or consent, with unsubscribe
@@ -168,7 +212,7 @@ Segment names match the segmentation cube on the site. Moved surface and Lapsing
 
 | Event                                            | Properties                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Feeds                                  |
 |--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| conversation_completed                           | surface, model, turns, output_type (AEI's 30+ output categories[<sup>5</sup>](https://www.anthropic.com/research/economic-index-june-2026-report), e.g. explanation, document_report, guidance, recipe, creative_writing, academic_paper, app…); use_context: work / personal / coursework[<sup>16</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report); interaction_mode: directive, feedback_loop, task_iteration, learning, validation; local_hour, weekday from the device; task_success, Claude's own assessment by classifier[<sup>16</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report) | clusters, cadence, magic-moment timing |
+| conversation_completed                           | surface, model, turns, output_type (AEI's 30+ output categories[<sup>5</sup>](https://www.anthropic.com/research/economic-index-june-2026-report), e.g. explanation, document_report, guidance, recipe, creative_writing, academic_paper, app…); use_context: work / personal / coursework[<sup>17</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report); interaction_mode: directive, feedback_loop, task_iteration, learning, validation; local_hour, weekday from the device; task_success, Claude's own assessment by classifier[<sup>17</sup>](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report) | clusters, cadence, magic-moment timing |
 | file_attached                                    | file_kind                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | "brings own work" signal               |
 | artifact_created                                 | artifact_type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | capability adoption                    |
 | connector_enabled                                | connector: gmail, calendar, drive…                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | daily-habit hooks                      |
@@ -190,6 +234,8 @@ Segment names match the segmentation cube on the site. Moved surface and Lapsing
 | tenure_bucket    | 0–14d, 15–60d, 2–6m, 6m+                                                               | days since signup                               |
 
 Why 28 days: it is 4 full weeks, so every weekday counts the same in cadence, and it stays inside the 30-day retention that applies when training is off (policy table above), so one rule fits every user. The daily recompute keeps tags fresh for the next trigger.
+
+**Labels shared with the Economic Index:** the modes in mode_primary are the ones the Economic Index publishes per task[<sup>16</sup>](https://www.anthropic.com/economic-index). Conversations matched to picking KPIs for digital campaigns run 74% task_iteration; collecting web metrics runs 38% directive and 29% feedback_loop. The output_type groups line up with its artifact types, worldwide: explanation 16.7%, document or report 14.9%, advice 10.7%, analysis or summary 5.6%, email 4.6%, app or website 4.2%, plan or strategy 4.1%. Documents reach 18.7% in Brazil and 22.7% in Indonesia. So lifecycle tags use the same labels as Anthropic's own classifiers.
 
 ## 7. Space and channels: what goes where
 
@@ -246,7 +292,7 @@ Limit-hit message, today vs the rewrite, with the reasoning: [claudeai.oksanadiu
 
 ## 9. Experiment engine: incrementality and test design
 
-Permanent testing: every flow has a live test, every test has a sample size and kill signals before launch, and one global holdout measures the whole program.[<sup>19</sup>](https://claudeai.oksanadiu.com/#/tests)
+Permanent testing: every flow has a live test, every test has a sample size and kill signals before launch, and one global holdout measures the whole program.[<sup>20</sup>](https://claudeai.oksanadiu.com/#/tests)
 
 | Element           | Design                                                                                                                                                                                              |
 |-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -351,10 +397,10 @@ Lifecycle messages today describe features. A starter skill turns a message into
 
 **What already ships**
 
-- skills on every plan, Free included, since Feb 11, 2026[<sup>20</sup>](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/); Anthropic's own skills make presentations, spreadsheets, Word documents and PDFs[<sup>21</sup>](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
-- typing "/" in chat or Cowork opens a menu of the user's skills[<sup>22</sup>](https://blog.hubspot.com/marketing/claude-cowork-skills)
-- Claude builds a new skill through conversation: it asks about the user's process, then writes the skill[<sup>23</sup>](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)
-- the Cowork onboarding email of Aug 12, 2026 already offered a guided setup where Claude walks the user through it in the conversation. Rewritten, the email leads with "Type /setup-cowork"[<sup>24</sup>](https://claudeai.oksanadiu.com/rewrites/)
+- skills on every plan, Free included, since Feb 11, 2026[<sup>21</sup>](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/); Anthropic's own skills make presentations, spreadsheets, Word documents and PDFs[<sup>22</sup>](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+- typing "/" in chat or Cowork opens a menu of the user's skills[<sup>23</sup>](https://blog.hubspot.com/marketing/claude-cowork-skills)
+- Claude builds a new skill through conversation: it asks about the user's process, then writes the skill[<sup>24</sup>](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation)
+- the Cowork onboarding email of Aug 12, 2026 already offered a guided setup where Claude walks the user through it in the conversation. Rewritten, the email leads with "Type /setup-cowork"[<sup>25</sup>](https://claudeai.oksanadiu.com/rewrites/)
 
 Starter skills by job, with what Claude asks, what the user gets, when it is offered and the channel: [claudeai.oksanadiu.com/#/plan](https://claudeai.oksanadiu.com/#/plan).
 
@@ -370,6 +416,22 @@ Rules: one command per message, in the first 40 characters. The link opens claud
 Since I don't have access to actual data, I am replacing it with placeholders and formulas.
 
 Owners: product and engineering build; lifecycle picks the jobs and writes the messages; brand design and copy write the questions. WBS rows 8.5 and 8.6.
+
+**The next useful thing, by collaboration style**
+
+Which capability the welcome window and its emails show next follows the user's mode_primary tag, section 6. Shares are conversations matched to each occupation's tasks, May 2026[<sup>16</sup>](https://www.anthropic.com/economic-index).
+
+| Style        | mode_primary               | Conversations matched to                                                                              | Next useful thing to show                                                            |
+|--------------|----------------------------|-------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| Delegator    | directive, feedback_loop   | \[S\] software developers' tasks 61% automation; collecting web metrics 68%; placing SEO keywords 64% | features that run without the user: Claude Code, Cowork, scheduled tasks, connectors |
+| Collaborator | task_iteration, validation | \[S\] editors' tasks 66% augmentation; marketing managers' tasks 62%; picking KPIs 78%                | features that keep context: projects, memory, styles                                 |
+| Learner      | learning                   | \[S\] tutors' tasks: reviewing class material 49% learning mode; teaching study skills 46%            | features that teach: the learning style, Research, /quiz-me                          |
+
+Test variable inside big bet 1: the next capability picked by collaboration style, against one fixed order for all.
+
+**First 60-second tasks, from the most frequent work tasks**
+
+\[S\] share of all conversations, worldwide: find information 4.95%, answer reference questions 3.74%, product advice 2.25%, software help 1.98%, write or change code 1.47%, money questions 1.37%, teaching materials 0.98%, write or edit copy 0.97%, health questions 0.81%, business email 0.76%[<sup>16</sup>](https://www.anthropic.com/economic-index). They seed the first task offered per declared job in big bet 1.
 
 Big bets go in this order: the welcome window and its email flows first, then the limit moment.
 
@@ -397,6 +459,8 @@ Every test is also read against the global holdout, section 9.
 | Green | account, plan, billing, usage counts, limit hits, feature events, declared jobs, surface, locale, message engagement | all channels, consent where the law needs it                                               |
 | Amber | coarse cluster labels from classifiers, used in product or exported                                                  | in product first; export only after legal sign-off; never quoted back; user can switch off |
 | Red   | conversation content, topics, sensitive categories, inferred age or health, minors                                   | never for targeting, copy or ads                                                           |
+
+**Care rule:** \[S\] emotional support is 3.4% and companionship 1.4% of conversations worldwide; emotional support reaches 4.5% in the US and 5.0% in Japan[<sup>16</sup>](https://www.anthropic.com/economic-index). A session the in-product classifier matches to these topics shows no promotional card, nudge or upsell at the limit. The label is used only to hold messages back and stays in the product, as the Red tier says.
 
 **Channel health: sending domain and comms engagement**
 
@@ -465,20 +529,22 @@ Full WBS with owners, days, "done when" and notes: [45-day plan WBS, Google Shee
 
 15\. [Anthropic Economic Index, March 2026 report](https://www.anthropic.com/research/economic-index-march-2026-report), Mar 2026
 
-16\. [Anthropic Economic Index, January 2026 report](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report), Jan 2026
+16\. [Anthropic Economic Index, data by country, US state, occupation, task and collaboration mode, May 2026 period](https://www.anthropic.com/economic-index), updated Jun 24, 2026
 
-17\. [Anthropic privacy center: how Clio analyzes usage patterns](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), updated Mar 16, 2026
+17\. [Anthropic Economic Index, January 2026 report](https://www.anthropic.com/research/anthropic-economic-index-january-2026-report), Jan 2026
 
-18\. [Anthropic privacy policy](https://www.anthropic.com/legal/privacy), effective Sep 10, 2026
+18\. [Anthropic privacy center: how Clio analyzes usage patterns](https://privacy.anthropic.com/en/articles/10812588-how-does-clio-analyze-usage-patterns-while-protecting-user-data), updated Mar 16, 2026
 
-19\. [claudeai.oksanadiu.com, experiments page](https://claudeai.oksanadiu.com/#/tests), Dec 2026
+19\. [Anthropic privacy policy](https://www.anthropic.com/legal/privacy), effective Sep 10, 2026
 
-20\. [MacRumors: Anthropic's Claude gets more free features](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/), Feb 11, 2026
+20\. [claudeai.oksanadiu.com, experiments page](https://claudeai.oksanadiu.com/#/tests), Dec 2026
 
-21\. [Claude Help Center: use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Dec 2026
+21\. [MacRumors: Anthropic's Claude gets more free features](https://www.macrumors.com/2026/02/11/anthropic-claude-more-free-features/), Feb 11, 2026
 
-22\. [HubSpot: Claude Cowork skills, how they work](https://blog.hubspot.com/marketing/claude-cowork-skills), updated Nov 19, 2026
+22\. [Claude Help Center: use skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude), Dec 2026
 
-23\. [Claude Academy: create a skill with Claude through conversation](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation), Dec 2026
+23\. [HubSpot: Claude Cowork skills, how they work](https://blog.hubspot.com/marketing/claude-cowork-skills), updated Nov 19, 2026
 
-24\. [claudeai.oksanadiu.com, rewrites page](https://claudeai.oksanadiu.com/rewrites/), Dec 2026
+24\. [Claude Academy: create a skill with Claude through conversation](https://academy.claude.com/tutorials/how-to-create-a-skill-with-claude-through-conversation), Dec 2026
+
+25\. [claudeai.oksanadiu.com, rewrites page](https://claudeai.oksanadiu.com/rewrites/), Dec 2026
