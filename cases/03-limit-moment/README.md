@@ -6,7 +6,7 @@ A free user who hits the limit has just used Claude enough to need more. Today t
 
 - before the limit: at ~70% of a session's limit in a long chat, a meter offers a fresh chat with a summary, so each message costs less
 - at the limit: honest choices. Free: Pro at the local price, or wait for the reset. Pro at its cap: wait, usage credits, or Max. In a chat the classifier matches to emotional support or companionship, no upsell at all
-- after the limit: at the 3rd hit in 7 days, the same-day push (mobile users only) and email from the strategy's rewrite #9; a reset reminder only for users who asked for one
+- after the limit: at the 3rd hit in 7 days, the same-day push (mobile users only) and email from the strategy's rewrite #9, with a forecast of the next block from the user's own week (work afternoons or personal evenings), so they can plan around it; a reset reminder only for users who asked for one
 
 It runs as the second big bet, after the welcome window: the new limit moment against today's limit message. Free → paid within 14 days decides it, and messages per week must not drop.
 

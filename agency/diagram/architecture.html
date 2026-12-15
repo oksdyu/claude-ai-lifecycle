@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf9f5;--ink:#1f1e1d;--mute:#6b6a65;--line:#dcd8cd;--acc:#c2410c;--card:#fff;--soft:#f3f1ea}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:13px/1.4 'Inter Tight',sans-serif;width:1600px;padding:40px 48px 36px;position:relative}
+h1{font:400 40px/1.1 'Instrument Serif',serif;letter-spacing:-.2px}
+.sub{color:var(--mute);font-size:15px;margin-top:6px}
+.band{margin-top:26px;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:14px 18px;display:flex;gap:26px;align-items:flex-start}
+.band .lab{font:400 20px/1.1 'Instrument Serif',serif;width:150px;flex:none}
+.band .lab small{display:block;font:12px/1.35 'Inter Tight';color:var(--mute);margin-top:4px}
+.grp{flex:1}
+.grp b{display:block;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--mute);margin-bottom:6px}
+.pill{display:inline-block;background:#fff;border:1px solid var(--line);border-radius:99px;padding:3px 10px;margin:0 4px 5px 0;font-size:12.5px}
+.lead{margin:30px auto 0;width:760px;background:var(--ink);color:#fff;border-radius:14px;padding:14px 20px;display:flex;gap:16px;align-items:center}
+.lead .n{background:var(--acc)}
+.lead p{color:#d8d5cc}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);column-gap:84px;row-gap:62px;margin-top:62px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 12px;position:relative;min-height:236px}
+.hd{display:flex;align-items:center;gap:10px;margin-bottom:6px}
+.n{flex:none;width:26px;height:26px;border-radius:50%;background:var(--ink);color:#fff;font-weight:600;font-size:13px;display:flex;align-items:center;justify-content:center}
+.t{font:400 23px/1.05 'Instrument Serif',serif}
+.lead .t{font-size:26px}
+.card p{margin:4px 0 8px}
+.row{font-size:12px;color:var(--mute);margin-top:3px}
+.row em{font-style:normal;color:var(--ink);font-weight:500}
+.cp{display:inline-block;margin-top:8px;border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:2px 8px;font-size:12px;font-weight:600}
+.chips{margin-top:8px}
+.chip{display:inline-block;background:var(--soft);border-radius:6px;padding:2px 7px;margin:0 3px 3px 0;font-size:11.5px;color:#45443f}
+.state{background:transparent;border:1.5px dashed #bdb8aa}
+.state .f{font-family:ui-monospace,Menlo,monospace;font-size:12px;margin-top:6px}
+.state .f span{color:var(--mute);font-family:'Inter Tight';display:block;margin-bottom:2px}
+.gate{min-height:auto;align-self:center;justify-self:center;width:200px;text-align:center;border:1.5px solid var(--acc);background:#fff7f2}
+.gate .t{font-size:21px;color:var(--acc)}
+.statebar{margin-top:40px;border:1.5px dashed #bdb8aa;border-radius:14px;padding:12px 18px;display:grid;grid-template-columns:150px repeat(4,1fr);gap:16px;align-items:start}
+.statebar .lab{font:400 20px/1.1 'Instrument Serif',serif}.statebar .lab small{display:block;font:12px/1.35 'Inter Tight';color:var(--mute);margin-top:4px}
+.statebar .f{font-size:12px;color:var(--mute)}.statebar code{display:block;font:12.5px ui-monospace,Menlo,monospace;color:var(--ink);margin-bottom:2px}
+.tl{margin-top:26px;border-top:1px solid var(--line);padding-top:16px;display:grid;grid-template-columns:150px repeat(6,1fr);gap:12px;align-items:start}
+.tl .lab{font:400 20px/1.1 'Instrument Serif',serif}
+.tl .lab small{display:block;font:12px/1.35 'Inter Tight';color:var(--mute);margin-top:4px}
+.m{border-left:3px solid var(--acc);padding:2px 0 2px 10px}
+.m b{display:block;font-size:13px}
+.m span{display:block;font-size:12px;color:var(--mute)}
+.rules{margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:6px 40px;font-size:12.5px;color:#45443f}
+.rules div::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:8px;vertical-align:1px}
+.toprow{display:flex;gap:84px;margin-top:30px;align-items:stretch}
+.hyg{margin-top:12px;border-top:1px solid #3a3936;padding-top:10px;font-size:12.5px;color:#d8d5cc}.hyg b{display:block;color:#fff;font-weight:600;margin-bottom:3px}.hyg div::before{content:"–";margin-right:6px;color:#f0a37c}
+.toprow .lead{margin:0;width:auto;flex:1;align-items:flex-start}
+.kb{flex:1.05;background:#fff;border:1.5px solid var(--ink);border-radius:14px;padding:12px 16px}
+.kb .t{font-size:24px}
+.cols{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:4px}
+.col{background:var(--soft);border-radius:8px;padding:6px 6px 4px;min-height:96px}
+.col b{display:block;font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.4px;color:var(--mute);margin-bottom:5px}
+.col i{display:block;font-style:normal;background:#fff;border:1px solid var(--line);border-left:3px solid #3f8f5a;border-radius:4px;padding:2px 6px;margin-bottom:4px;font-size:11.5px}
+.col i span{color:var(--mute)}
+.col i.ar{border-left-color:#d99a1e}.col i.bl{border-left-color:#c0392b}.col i.cr{font-weight:600}
+.dot{display:inline-block;width:8px;height:8px;border-radius:2px;background:#3f8f5a;margin:0 4px 0 10px;vertical-align:0}
+.dot.ar{background:#d99a1e}.dot.bl{background:#c0392b}
+svg#wires{position:absolute;left:0;top:0;pointer-events:none;overflow:visible}
+.wl{font:500 11px 'Inter Tight';fill:var(--acc)}
+</style></head><body>
+<h1>CRM agency in a repo: 8 agents run the 45-day plan</h1>
+<div class="sub">The playbook and plan are already written. The client plugs in inputs and connectors; agents do the first pass, people sign.</div>
+
+<div class="band">
+  <div class="lab">Inputs + connectors<small>what the client plugs in</small></div>
+  <div class="grp"><b>Data</b><span class="pill">warehouse, SQL</span><span class="pill">product events</span><span class="pill">billing</span><span class="pill">compute cost</span><span class="pill">acquisition</span></div>
+  <div class="grp"><b>Channels and tests</b><span class="pill">messaging: email, push, in-app</span><span class="pill">CASH</span><span class="pill">experiment platform</span><span class="pill">dashboard tool</span></div>
+  <div class="grp"><b>Knowledge</b><span class="pill">brand + voice</span><span class="pill">policy + consent</span><span class="pill">past readouts</span><span class="pill">support + survey</span><span class="pill">day-30 target</span></div>
+</div>
+
+<div class="toprow">
+<div class="lead" id="lead">
+  <div class="n">1</div>
+  <div style="flex:1"><div class="t">Account manager</div>
+  <p>Runs the plan day by day: picks due tasks, dispatches them, chases access, keeps the question log, writes the Friday one-pager and each checkpoint pack. Keeps the board clean.</p>
+  <div style="font-size:12px;color:#d8d5cc;margin-top:8px">owns 1.1, 1.3, 1.7–1.9, 7.1–7.3; signs: lifecycle lead, hiring manager</div>
+  <span class="cp" style="border-color:#f0a37c;color:#f0a37c">CP1 ready to start, day 5</span>
+  <div class="hyg"><b>Board rules, checked daily</b>
+  <div>every card has an owner agent, a signer, a due day and a done-when</div>
+  <div>a card past its due day gets at risk or blocked, with a reason</div>
+  <div>a blocked card names who unblocks it and when they were asked</div>
+  <div>plan updates add or cut cards, and log.md says why</div></div></div>
+</div>
+<div class="kb" id="kb">
+  <div class="hd"><div class="t">Kanban board</div><div class="row" style="margin:0 0 0 auto">every task and test is a card; the board is the one place for status</div></div>
+  <div class="cols">
+    <div class="col"><b>Backlog</b><i>1.2 <span>policy page</span></i><i>2.1 <span>data map</span></i><i>4.3 <span>size segments</span></i><i class="cr">6.4 <span>shortlist 5</span></i></div>
+    <div class="col"><b>Ready</b><i>1.6 <span>brand page</span></i><i>3.1 <span>flow map</span></i></div>
+    <div class="col"><b>In progress</b><i>1.1 <span>access list</span></i><i class="ar">1.3 <span>interviews</span></i><i>1.4 <span>learn CASH</span></i></div>
+    <div class="col"><b>Guardrail</b><i>1.5 <span>past readouts</span></i></div>
+    <div class="col"><b>Sign-off</b><i class="bl">1.8 <span>day-30 target</span></i></div>
+    <div class="col"><b>Done</b><i>1.9 <span>team hours</span></i></div>
+  </div>
+  <div class="row" style="margin-top:8px">card: WBS #, owner agent, signer, due day, done when, health <span class="dot"></span>on track <span class="dot ar"></span>at risk <span class="dot bl"></span>blocked</div>
+  <div class="row" style="margin-top:10px;padding-top:9px;border-top:1px solid var(--line)">lives in: <em>GitHub Projects, on the repo's issues; one issue per task, milestones for CP1 to CP5</em></div>
+  <div class="row">views: <em>by stage, by agent, by day, critical path only</em></div>
+</div>
+</div>
+
+<div class="grid">
+  <div class="card" id="c2"><div class="hd"><div class="n">2</div><div class="t">Data engineer</div></div>
+    <p>Data map, quality checks, the 10 cleaning rules, metric definitions, the user-level table, the daily signal table.</p>
+    <div class="row">owns <em>2.1–2.5, 4.6, 8.3</em></div><div class="row">signs: <em>data engineer</em></div>
+    <span class="cp">CP2 data trusted, day 15</span>
+    <div class="chips"><span class="chip">warehouse</span><span class="chip">product events</span><span class="chip">billing</span></div></div>
+
+  <div class="card" id="c3"><div class="hd"><div class="n">3</div><div class="t">Analyst</div></div>
+    <p>Survival curves, segment sizes, the holdout, sample sizes, dashboards, every readout against control and holdout.</p>
+    <div class="row">owns <em>4.1–4.3, 5.1–5.5, 6.2, 7.5, 8.7</em></div><div class="row">signs: <em>data scientist</em></div>
+    <span class="cp">CP4 lift measurable, day 25</span>
+    <div class="chips"><span class="chip">warehouse</span><span class="chip">experiment platform</span><span class="chip">dashboard tool</span></div></div>
+
+  <div class="card" id="c4"><div class="hd"><div class="n">4</div><div class="t">CRM strategist</div></div>
+    <p>Profit formula, value-leak map, the test shortlist with its economics, big-bet scopes, the 90-day roadmap. Re-ranks after every readout.</p>
+    <div class="row">owns <em>1.5, 3.4, 4.4, 4.5, 6.3–6.5, 7.4</em></div><div class="row">signs: <em>lifecycle lead, PM, finance</em></div>
+    <span class="cp">CP3 leaks ranked, day 22</span>
+    <div class="chips"><span class="chip">warehouse</span><span class="chip">compute cost</span><span class="chip">past readouts</span><span class="chip">support</span></div></div>
+
+  <div class="card" id="c5"><div class="hd"><div class="n">5</div><div class="t">Creative</div></div>
+    <p>Brand page, control and variant copy, survey wording, starter-skill briefs, screen concepts for the big bets.</p>
+    <div class="row">owns <em>1.6, 6.6, 8.2, 8.5</em></div><div class="row">signs: <em>brand design and copy</em></div>
+    <div class="chips" style="margin-top:12px"><span class="chip">brand + voice</span><span class="chip">design tool</span></div></div>
+
+  <div class="card" id="c8"><div class="hd"><div class="n">8</div><div class="t">Lifecycle ops</div></div>
+    <p>Maps CASH and every live flow, sends per user, deliverability. Before launch it checks caps, the send calendar and the holdout flag, then launches after the ok and watches the first sends.</p>
+    <div class="row">owns <em>1.4, 3.1–3.3, 6.8, 8.1</em></div><div class="row">signs: <em>lifecycle operations</em></div>
+    <span class="cp">CP5 tests live, day 30</span>
+    <div class="chips"><span class="chip">messaging platform</span><span class="chip">CASH</span><span class="chip">Postmaster</span></div></div>
+
+  <div class="card gate" id="gt"><div class="t">Human ok</div><div class="row" style="margin-top:4px">lifecycle ops + legal sign every launch</div></div>
+
+  <div class="card" id="c7"><div class="hd"><div class="n">7</div><div class="t">Technical specialist</div></div>
+    <p>Connects every system, syncs segments into the messaging platform, turns each brief into a build spec, builds email, push and in-app, and tests them on real inboxes and devices.</p>
+    <div class="row">owns <em>1.10, 6.1, 6.7, 8.4, 8.6</em></div><div class="row">signs: <em>growth engineering</em></div>
+    <div class="chips" style="margin-top:12px"><span class="chip">connectors</span><span class="chip">messaging platform</span><span class="chip">warehouse sync</span><span class="chip">seed inboxes + test devices</span></div></div>
+
+  <div class="card" id="c6"><div class="hd"><div class="n">6</div><div class="t">Guardrail</div></div>
+    <p>Checks every output before a person sees it: house rules, number rules, green / amber / red data tiers, the care rule, consent per market.</p>
+    <div class="row">owns <em>1.2, plus review of all</em></div><div class="row">signs: <em>legal and privacy</em></div>
+    <div class="chips" style="margin-top:12px"><span class="chip">policy + consent, read only</span></div></div>
+</div>
+
+<div class="statebar"><div class="lab">Shared state<small>files behind the cards</small></div>
+  <div class="f"><code>state/tests.json</code>each test: segment, metric, sample, kill rule, economics</div>
+  <div class="f"><code>state/numbers.json</code>every placeholder D₁… with value, source, date</div>
+  <div class="f"><code>state/log.md</code>decisions, questions, plan changes</div>
+  <div class="f"><code>outputs/</code>every deliverable, linked from its card</div></div>
+<div class="tl">
+  <div class="lab">Step by step<small>one agent owns each gate</small></div>
+  <div class="m"><b>CP1, day 5</b><span>ready to start; account manager; hiring manager decides</span></div>
+  <div class="m"><b>day 10</b><span>2 quick tests live on running flows; technical specialist</span></div>
+  <div class="m"><b>CP2, day 15</b><span>data trusted; data engineer; DS lead decides</span></div>
+  <div class="m"><b>CP3, day 22</b><span>top 3 leaks sized; strategist; hiring manager decides</span></div>
+  <div class="m"><b>CP4, day 25</b><span>lift measurable; analyst; DS lead decides</span></div>
+  <div class="m"><b>CP5, day 30 → 45</b><span>5 tests live, then readouts; lifecycle ops, analyst; hiring manager decides</span></div>
+</div>
+
+<div class="rules">
+  <div>read only by default; the technical specialist, ops and analyst write to live systems only after a human ok</div>
+  <div>agents move their own cards; only the account manager moves a card to done, after the sign-off</div>
+  <div>house rules bind every agent</div>
+  <div>a no-go at a checkpoint runs the plan's no-go action</div>
+</div>
+
+<svg id="wires"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#c2410c"/></marker></defs></svg>
+<script>
+document.fonts.ready.then(()=>{
+const s=document.getElementById('wires');s.setAttribute('width',document.body.scrollWidth);s.setAttribute('height',document.body.scrollHeight);
+const B=id=>document.getElementById(id).getBoundingClientRect();
+const ns='http://www.w3.org/2000/svg';
+function line(d,dash){const p=document.createElementNS(ns,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#c2410c');p.setAttribute('stroke-width','1.6');if(dash)p.setAttribute('stroke-dasharray','4 4');p.setAttribute('marker-end','url(#a)');s.appendChild(p)}
+function lab(x,y,t,anc){const e=document.createElementNS(ns,'text');e.setAttribute('x',x);e.setAttribute('y',y);e.setAttribute('class','wl');e.setAttribute('text-anchor',anc||'middle');e.textContent=t;s.appendChild(e)}
+function H(a,b,t){const A=B(a),C=B(b),y=A.top+70;line(`M${A.right+2},${y}L${C.left-3},${y}`);lab((A.right+C.left)/2,y-8,t)}
+H('c2','c3','clean table');H('c3','c4','sizes');H('c4','c5','test briefs');
+let A=B('c5'),C=B('c6');let x=A.left+A.width/2;line(`M${x},${A.bottom+2}L${x},${C.top-3}`);lab(x+8,(A.bottom+C.top)/2+4,'variants','start');
+A=B('c6');C=B('c7');let y=A.top+A.height/2;line(`M${A.left-2},${y}L${C.right+3},${y}`);lab((A.left+C.right)/2,y-8,'checked');
+A=B('c7');C=B('gt');y=C.top+C.height/2;line(`M${A.left-2},${y}L${C.right+3},${y}`);lab((A.left+C.right)/2,y-8,'built');
+A=B('gt');C=B('c8');line(`M${A.left-2},${y}L${C.right+3},${y}`);lab((A.left+C.right)/2,y-8,'go');
+A=B('c8');C=B('c3');{const x1=A.left+A.width/2,x2=C.left+C.width/2,ym=(A.top+B('c2').bottom)/2;line(`M${x1},${A.top-2}L${x1},${ym}L${x2},${ym}L${x2},${C.bottom+3}`);lab(x2+8,ym+16,'live tests → readout','start');}
+// lead bus
+const L=B('lead');const cs=['c2','c3','c4','c5'].map(B);const by=L.bottom+30;
+const p=document.createElementNS(ns,'path');p.setAttribute('d',`M${L.left+L.width/2},${L.bottom}L${L.left+L.width/2},${by}M${cs[0].left+cs[0].width/2},${by}L${cs[3].left+cs[3].width/2},${by}`);p.setAttribute('stroke','#1f1e1d');p.setAttribute('stroke-width','1.4');p.setAttribute('fill','none');s.appendChild(p);
+cs.forEach(c=>{const q=document.createElementNS(ns,'path');const cx=c.left+c.width/2;q.setAttribute('d',`M${cx},${by}L${cx},${c.top-3}`);q.setAttribute('stroke','#1f1e1d');q.setAttribute('stroke-width','1.4');q.setAttribute('marker-end','url(#b)');s.appendChild(q)});
+const mk=document.createElementNS(ns,'marker');mk.setAttribute('id','b');mk.setAttribute('viewBox','0 0 10 10');mk.setAttribute('refX','9');mk.setAttribute('refY','5');mk.setAttribute('markerWidth','7');mk.setAttribute('markerHeight','7');mk.setAttribute('orient','auto');mk.innerHTML='<path d="M0,0L10,5L0,10z" fill="#1f1e1d"/>';s.querySelector('defs').appendChild(mk);
+const t=document.createElementNS(ns,'text');t.setAttribute('x',L.left+L.width/2+10);t.setAttribute('y',by-9);t.setAttribute('style','font:500 11.5px Inter Tight;fill:#1f1e1d');t.textContent='dispatches tasks, collects outputs, posts sign-off asks';s.appendChild(t);
+{const a=B('lead'),k=B('kb');const y=a.top+a.height/2;line(`M${a.right+3},${y}L${k.left-3},${y}`);const q=s.lastChild;q.setAttribute('marker-start','url(#a)');lab((a.right+k.left)/2,y-8,'keeps clean');lab((a.right+k.left)/2,y+16,'daily');}
+document.body.setAttribute('data-ready','1');
+});
+</script>
+</body></html>

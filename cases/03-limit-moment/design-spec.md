@@ -41,7 +41,8 @@ After a choice, the wall is replaced by a one-line confirmation in green.
 | Pro at its cap | ![](screens/02d-pro-cap-wall.png) |
 | Pro, usage credits on | ![](screens/02e-pro-credits-on.png) |
 | care rule | ![](screens/02f-care-rule-wall.png) |
-| push and email, next to today's email | ![](screens/03-push-and-email.png) |
+| push and email with the limit forecast, someone who uses Claude for work, next to today's email | ![](screens/03-push-and-email.png) |
+| the same for someone who uses Claude for personal life | ![](screens/03b-push-and-email-personal.png) |
 
 ## States
 
@@ -73,12 +74,13 @@ Source: "strategy" means the line comes from the handbook or the rewrites page a
 | free wall buttons | See Pro, local price / Wait until 6 pm | strategy, rewrite #9 (the middle dot changed to a comma) |
 | Pro wall heading | You hit your limit 3 times this week, mostly on research chats. | draft, from rewrite #9 |
 | Pro wall sub line | Three ways on from here. Your limit resets at 6 pm. | draft |
-| Pro wall rows | Wait until 6 pm, We'll let you know when it resets. / Keep going with usage credits, Billed at API rates, up to the monthly cap you set. / Max: 5× the usage of Pro, $100 a month, in your currency | draft |
+| Pro wall rows | Wait until 6 pm, We'll let you know when it resets. / Keep going with usage credits, Billed at API rates, up to the monthly cap you set. / Max: 5× the usage of Pro, $100 a month | draft |
 | care-rule wall | You've reached this session's limit. It resets at 6 pm. | draft |
-| confirmations | We'll let you know at 6 pm, when your limit resets. / Checkout opens with Pro, priced in your currency. / Usage credits are on. You can keep going. | draft |
-| push, 3rd hit | You hit the limit 3 times this week / Pro gives you more room for your research chats. See your price. | strategy, rewrite #9 |
-| email, 3rd hit | subject: 3 limit hits this week. here's what pro changes for you / body: priced in your currency. yearly saves 17% / button: see pro in my currency | strategy, rewrite #9 |
-| reset reminder push | Your limit has reset / Pick up [chat title] where you left off. | draft |
+| confirmations | We'll let you know at 6 pm, when your limit resets. / Checkout opens with Pro. / Usage credits are on. You can keep going. | draft |
+| push, 3rd hit | You hit the limit 3 times this week / At this pace, your research stops again Friday around 3 pm. Pro gives you more room. | title: strategy, rewrite #9; body: draft |
+| email, 3rd hit | subject: 3 limit hits this week. here's what pro changes for you / forecast: Your research stopped on Monday, Wednesday and Thursday afternoons. At this pace, Friday stops around 3 pm. / week strip: each hit as a dot, the forecast as a dashed dot / body: priced in your currency. yearly saves 17% / button: see pro | subject, body line and button: strategy, rewrite #9 (button as in handbook section 8 row 9); forecast and strip: draft |
+| email, personal-life variant | Your trip planning stopped on Tuesday, Thursday and Saturday evenings. At this pace, Sunday stops around 8 pm. | draft |
+| reset reminder push | Your limit has reset / Pick up [chat title] where you left off. Sent at the reset time, or at 9 am when the reset falls in quiet hours | draft |
 
 "Research chats" comes from the chats' task label (handbook section 6). That is an amber-tier label in section 11: in product first, and in push or email only after legal sign-off (README gap 14). Without sign-off, the push and email drop the kind of work and keep the count.
 

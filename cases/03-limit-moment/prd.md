@@ -50,7 +50,7 @@ Plan is frozen at entry, so a user stays in one plan row for the readout.
 | R5 | Pro or Max wall at the cap: wait (Remind me), usage credits (Turn on, with the spend cap), and the next plan at the local price (D5) | credits turn on in one tap after the user sets or confirms a monthly cap; nothing is charged before that |
 | R6 | Care rule: in a chat matched to emotional support or companionship, the wall shows the reset time and Remind me only | checked at render; logged with protected_chat = true if an upsell would have shown |
 | R7 | "Wait" or "Remind me" schedules one reset reminder: push on mobile users, email otherwise | sent at the reset time only; cancelled if the user is back in Claude before it |
-| R8 | 3rd hit in 7 days: same-day push (mobile users only) and email from rewrite #9, if the user didn't upgrade in-app | suppressed for 7 days after an upgrade or a credits purchase; one of each per week at most |
+| R8 | 3rd hit in 7 days: same-day push (mobile users only) and email from rewrite #9, if the user didn't upgrade in-app. Both say when the next block is likely, from the user's own hits this week (weekday and hour), so the user can plan around it | the forecast uses only limit hits and local time; suppressed for 7 days after an upgrade or a credits purchase; one of each per week at most |
 | R9 | Every step is logged in both arms | events in [instrumentation.md](instrumentation.md); the control arm logs the 70% and 90% moments without showing anything |
 | R10 | Behind a flag with a kill switch | flag off returns today's limit message at once |
 
