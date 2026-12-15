@@ -17,8 +17,7 @@ Concept by Oksana. Event names are proposals; map them to the existing event sch
 | Event | Fires when | Properties | Arms |
 |---|---|---|---|
 | `limit_meter_reached` | the account reaches 70% and 90% of a session's limit | pct (70 or 90), session_id, shown (true if the meter rendered), long_thread, protected_chat | both (the control logs it and shows nothing) |
-| `fresh_chat_offer_tapped` | a meter button is pressed | choice (fresh, keep), session_id | new_moment |
-| `fresh_chat_summary_sent` | the summary in the new chat is sent | edited (true if the user changed it) | new_moment |
+| `limit_meter_dismissed` | "Got it" is pressed | session_id | new_moment |
 | `limit_hit` | the session or weekly limit is reached | limit (5h, weekly), session_id, thread_length_bucket, plan | both |
 | `limit_wall_shown` | the wall renders | variant (free, pro_cap, max_cap, care), protected_chat (true only by mistake for variants other than care) | new_moment; the control logs today's message as variant `today` |
 | `limit_wall_choice` | a wall button is pressed | choice (upgrade, wait, credits), variant | both (the control logs its one button as upgrade) |
@@ -39,4 +38,4 @@ Rules:
 
 One row per entry week, arm and plan (free or paid), built by [dashboard/limit-moment-cohorts.sql](dashboard/limit-moment-cohorts.sql):
 
-cohort_week, arm, plan, users, users_7d, active3_7d, hit_users_7d, hit_msgs_7d, near_users_7d, near_msgs_7d, users_y, msgs_wk_sum, msgs_wk_sumsq, free_14d, paid_14d, paid_y, moved_up_y, meter_shown, fresh_tap, wall_shown, pick_upgrade, pick_wait, pick_credits, protected_upsell. Counts are users, except the message sums and protected_upsell, which counts walls.
+cohort_week, arm, plan, users, users_7d, active3_7d, hit_users_7d, hit_msgs_7d, near_users_7d, near_msgs_7d, users_y, msgs_wk_sum, msgs_wk_sumsq, free_14d, paid_14d, paid_y, moved_up_y, meter_shown, wall_shown, pick_upgrade, pick_wait, pick_credits, protected_upsell. Counts are users, except the message sums and protected_upsell, which counts walls.

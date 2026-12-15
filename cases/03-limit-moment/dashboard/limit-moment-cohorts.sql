@@ -2,7 +2,7 @@
 -- BigQuery standard SQL. Table and event names are placeholders: map them to the warehouse.
 -- A user enters the test, and is assigned an arm, the first time they reach 70% of a session's limit.
 -- Both arms log that moment; only the new arm sees the meter. Entering before the limit keeps the arms comparable:
--- the fresh-chat offer changes who goes on to hit the limit, so the test can't start at the hit.
+-- the heads-up can change who goes on to hit the limit, so the test can't start at the hit.
 -- Counts that need a full window (7 days, 14 days, Y days) fill in only for users whose window has passed.
 WITH params AS (
   SELECT 14 AS y_days       -- Y in the strategy: days after entry for messages per week and Pro/Max moves; set before launch
@@ -48,7 +48,6 @@ per_user AS (
                      AND CASE JSON_VALUE(ev.props, '$.to_plan') WHEN 'pro' THEN 1 WHEN 'max' THEN 2 WHEN 'ultra' THEN 3 ELSE 0 END
                        > CASE JSON_VALUE(ev.props, '$.from_plan') WHEN 'pro' THEN 1 WHEN 'max' THEN 2 WHEN 'ultra' THEN 3 ELSE 0 END))) AS moved_up_y,
     LOGICAL_OR(ev.event_name = 'limit_meter_reached' AND JSON_VALUE(ev.props, '$.shown') = 'true') AS meter_shown,
-    LOGICAL_OR(ev.event_name = 'fresh_chat_offer_tapped' AND JSON_VALUE(ev.props, '$.choice') = 'fresh') AS fresh_tap,
     LOGICAL_OR(ev.event_name = 'limit_wall_shown' AND JSON_VALUE(ev.props, '$.variant') != 'care') AS wall_shown,
     LOGICAL_OR(ev.event_name = 'limit_wall_choice' AND JSON_VALUE(ev.props, '$.choice') = 'upgrade') AS pick_upgrade,
     LOGICAL_OR(ev.event_name = 'limit_wall_choice' AND JSON_VALUE(ev.props, '$.choice') = 'wait') AS pick_wait,
@@ -80,7 +79,6 @@ SELECT
   COUNTIF(plan = 'paid' AND done_y) AS paid_y,
   COUNTIF(plan = 'paid' AND done_y AND moved_up_y) AS moved_up_y,
   COUNTIF(meter_shown) AS meter_shown,
-  COUNTIF(fresh_tap) AS fresh_tap,
   COUNTIF(wall_shown) AS wall_shown,
   COUNTIF(pick_upgrade) AS pick_upgrade,
   COUNTIF(pick_wait) AS pick_wait,

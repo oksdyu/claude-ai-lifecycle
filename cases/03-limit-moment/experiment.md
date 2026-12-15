@@ -4,7 +4,7 @@ Concept by Oksana. To agree with data science before launch (5.2, 5.3)
 
 ## Hypothesis
 
-If users see that a long thread costs more and get a fresh chat before the limit, and then honest choices at the limit priced in their own currency, more free users start paying within 14 days and users keep their usage after the limit.
+If users are told before the limit that a long thread uses more of it, and then get honest choices at the limit priced in their own currency, more free users start paying within 14 days and users keep their usage after the limit.
 
 ## Design
 
@@ -29,7 +29,7 @@ If users see that a long thread costs more and get a fresh chat before the limit
 | Watched | Active 3+ of the 7 days after | active3_7d ÷ users_7d |
 | Watched | Pro or Max moved up or turned on credits within Y days (D₁₉) | moved_up_y ÷ paid_y |
 | Watched, after the test | 60-day retention by upgrade trigger | payers still paying at day 60 ÷ payers, by `plan_changed.trigger` |
-| Explains | Took the fresh chat; wall picks | fresh_tap ÷ meter_shown; pick_x ÷ wall_shown |
+| Explains | Saw the heads-up; wall picks | meter_shown ÷ users; pick_x ÷ wall_shown |
 | Guardrail | Upsells shown in protected chats | count, must be 0 |
 | Guardrail | Push turned off, email unsubscribes | per send, against the control's sends |
 

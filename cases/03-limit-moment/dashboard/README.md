@@ -2,7 +2,7 @@
 
 [Open the dashboard](https://claude.ai/artifact/PfQRUvjrLPnkGjSQbFfc6M)
 
-What it shows: free → paid within 14 days for the new limit moment vs today's limit message, messages per week in the Y days after entry, lift with a 95% interval on every rate, the rationing check with the kill rule, what people pick at the meter and the wall, protected-chat upsells, and cohorts by entry week. Until data is connected, every number shows as a placeholder (N₁, C₁, Δ₁…) with its formula.
+What it shows: free → paid within 14 days for the new limit moment vs today's limit message, messages per week in the Y days after entry, lift with a 95% interval on every rate, the rationing check with the kill rule, who saw the heads-up and what people pick at the wall, protected-chat upsells, and cohorts by entry week. Until data is connected, every number shows as a placeholder (N₁, C₁, Δ₁…) with its formula.
 
 ## Connect it
 
