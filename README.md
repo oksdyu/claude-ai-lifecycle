@@ -2,6 +2,8 @@
 
 Lifecycle strategy for claude.ai by Oksana Diu. Interactive model: [claudeai.oksanadiu.com](https://claudeai.oksanadiu.com)
 
+All links on one page: [LINKS.md](LINKS.md). The short version: [Who is closest to their next Claude plan?](https://claudeai.oksanadiu.com/memo/)
+
 ## Value leaks where the customer doesn't see value:
 
 1. **low/middle usage paid**: a risk (cancel at renewal)
